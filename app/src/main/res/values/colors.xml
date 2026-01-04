@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Theme 1: VibeSync Dark (Your Signature Red Theme) -->
+    <color name="vibe_red_primary">#E53935</color>
+    <color name="vibe_red_dark_background">#FF121212</color>
+    <color name="vibe_red_surface">#FF1E1E1E</color>
+    <color name="vibe_red_text_primary">#FFFFFFFF</color>
+    <color name="vibe_red_text_secondary">#B3FFFFFF</color>
+
+    <!-- Theme 2: Spotify Green (Official Brand Colors) -->
+    <color name="spotify_green_primary">#1DB954</color>
+    <color name="spotify_green_dark_background">#FF121212</color>
+    <color name="spotify_green_surface">#FF282828</color>
+    <color name="spotify_green_text_primary">#FFFFFFFF</color>
+    <color name="spotify_green_text_secondary">#B3FFFFFF</color>
+
+    <!-- Theme 3: VibeSync Light (Inspired by YouTube/Apple) -->
+    <color name="light_red_primary">#FF0000</color>
+    <color name="light_background">#FFF5F5F5</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_text_primary">#DE000000</color> <!-- 87% black -->
+    <color name="light_text_secondary">#8A000000</color> <!-- 54% black -->
+</resources>

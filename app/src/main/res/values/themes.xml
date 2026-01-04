@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Application Theme -->
+    <style name="Base.Theme.VibeSync" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Default attributes that will be overridden by specific themes -->
+        <item name="colorPrimary">@color/vibe_red_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/vibe_red_surface</item>
+        <item name="android:windowBackground">@color/vibe_red_dark_background</item>
+        <item name="android:textColorPrimary">@color/vibe_red_text_primary</item>
+        <item name="android:textColorSecondary">@color/vibe_red_text_secondary</item>
+    </style>
+
+    <!-- Theme 1: VibeSync Dark/Red Theme -->
+    <style name="Theme.VibeSync.Red" parent="Base.Theme.VibeSync" />
+
+    <!-- Theme 2: Spotify Green Theme -->
+    <style name="Theme.VibeSync.Green" parent="Base.Theme.VibeSync">
+        <item name="colorPrimary">@color/spotify_green_primary</item>
+        <item name="colorSurface">@color/spotify_green_surface</item>
+        <item name="android:windowBackground">@color/spotify_green_dark_background</item>
+        <item name="android:textColorPrimary">@color/spotify_green_text_primary</item>
+        <item name="android:textColorSecondary">@color/spotify_green_text_secondary</item>
+    </style>
+
+    <!-- Theme 3: VibeSync Light Theme -->
+    <style name="Theme.VibeSync.Light" parent="Base.Theme.VibeSync">
+        <item name="colorPrimary">@color/light_red_primary</item>
+        <item name="colorSurface">@color/light_surface</item>
+        <item name="android:windowBackground">@color/light_background</item>
+        <item name="android:textColorPrimary">@color/light_text_primary</item>
+        <item name="android:textColorSecondary">@color/light_text_secondary</item>
+    </style>
+</resources>
